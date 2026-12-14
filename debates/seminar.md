@@ -16,6 +16,131 @@
 
 ---
 
+## Cheat sheet (start here)
+
+**The story:** Ruthie, 73, took down or wrecked her town's 10 traffic cameras over 10 nights because she believed they spied on her neighbors. She admitted it. The jury decides what to do with her.
+
+**The key idea:** both sides agree the cameras are a problem. The fight is only about **how** to fix them: through the system, or on your own.
+
+**Is it about vigilantism?** Yes, and the word itself is part of the fight. Position 1 calls it vigilantism: one person decided alone and carried out the verdict herself. Position 2 calls it direct action or principled resistance, like civil disobedience. Saying that split out loud is a strong opener for either side.
+
+**The fact that powers both sides:** in January 2026, federal immigration agents ran hundreds of searches on Twin Cities plate-reader data, mostly Fridley's. Fridley blocked them on Jan 27, 2026, the same month Ruthie acted.
+
+|                      | Position 1: She was wrong                                                                                                    | Position 2: She was right                                                                                                                |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| **Point 1**          | The system works. Cities voted to drop these cameras in 2026. She had a garden club and could have packed a council meeting. | The laws failed. Minnesota lets the data go to "law enforcement," and federal agents count. The rule worked as written and still failed. |
+| **Point 2**          | Being sure isn't enough. UK 5G tower arsonists were sure too, and wrong.                                                     | Nobody consented. Week 2: "Was it collected for the purpose you're using it for?" Traffic data used for immigration searches fails.      |
+| **Point 3**          | Accountability applies to everyone. We demand it of Meta; she calls her confession "not an admission of guilt."              | She was restrained: hurt no one, targeted only the cameras, owned it in court. Juries have spared principled lawbreakers before.         |
+| **Fallback line**    | "Convict her, then go easy at sentencing."                                                                                   | "Her line: nobody hurt, only the harm targeted, truth told in court."                                                                    |
+| **Hardest question** | "The data reached federal agents before any vote. How is that working?"                                                      | "Where's your line? Does it excuse the 5G arsonists?"                                                                                    |
+| **Answer**           | "Slow isn't broken. Push harder through councils, audits, and elections. Don't grab a saw."                                  | "No. They acted on a false claim and used fire. Her concern was documented in her own state, and she hurt nobody."                       |
+
+### Lecture ideas to name out loud
+
+Say the week first ("Week 4 told us..."), then make the point.
+
+**1. Morals vs. ethics** (Week 3, Dewey): morals are inherited habits; ethics is "reflective and reasoned evaluation," weighing "the rights of others."
+
+- **P1:** The jury liking Ruthie is morals. Ethics gives the same verdict for someone nobody likes, and weighs the neighbors who wanted the cameras.
+- **P2:** The town installed the cameras out of habit. Ruthie is the one who stopped and reasoned about her neighbors' rights.
+
+**2. Bonhoeffer and Arendt** (Week 3): give evil "a clear No"; the "banality of evil" is ordinary people not thinking about what they do.
+
+- **P1:** Bonhoeffer resisted the Nazis. Traffic cameras aren't that. Arendt's own fix was voluntary associations, and Ruthie had one: her garden club.
+- **P2:** Officers ran immigration searches because the system let them. That's Arendt's banality. Ruthie gave a clear No.
+
+**3. Informed consent** (Week 2): "Are you asking for permission or forgiveness?" "Was it collected for the purpose you're using it for?"
+
+- **P1:** Ruthie didn't ask permission either. Now she's asking the jury for forgiveness.
+- **P2:** No resident gave permission, and traffic data got reused for immigration searches.
+
+**4. Accountability** (Week 4): "Why do people not want accountability?" Meta, Ford, and Philip Morris were held to account, but "these take time."
+
+- **P1:** She admitted it, then called it "not an admission of guilt." That's the same dodge we criticize in companies.
+- **P2:** "Take time" is the problem. Philip Morris took seven years. Her neighbors were afraid now.
+
+**5. Don't decide alone** (Week 4, NIST): risks should be judged by a team, "not done in isolation or independently."
+
+- **P1 (best point):** Ruthie judged the risk, reached the verdict, and carried it out herself. That's the definition of a vigilante.
+- **P2:** The town skipped that process too. Who was the team that approved the cameras?
+
+**6. Risk = probability × magnitude** (Week 5): "mitigation doesn't mean avoiding every risk."
+
+- **P1:** The fix was mitigation, like Fridley blocking searches. Destroying everything is avoidance.
+- **P2:** The searches already happened, and the harm was deportation. That's high risk.
+
+**7. Legal isn't ethical** (Week 11, Uber): "What did Uber do that was considered to be unethical? Why wasn't it illegal?"
+
+- **P1:** The FTC later went after Uber. Enforcement closed the gap, not smashing servers.
+- **P2 (best point):** The course itself says legal and ethical can differ. Legality alone can't settle whether Ruthie was right.
+
+**8. Citizen vs. ethicist** (Week 12): your two views "may differ!"
+
+- **Either side, as a closer:** "As a citizen, I sympathize. As an ethicist, I judge the method." P1 adds: "and it fails." P2 adds: "and it was the most restrained one available."
+
+### Your plan: three ideas, both sides
+
+Same three lecture ideas either way: **informed consent** (Week 2), **don't decide alone** (Week 4), **legal isn't ethical** (Week 11). In the 10 minutes, give each idea about 3 minutes. If your group splits the points, each person takes one idea.
+
+#### Position 1: She was wrong
+
+**Open:** "We take the surveillance concern seriously. Our problem is how Ruthie responded to it."
+
+1. **Informed consent.** Week 2 asks, "Are you asking for permission or forgiveness?" The town should have asked residents before installing the cameras, and so should Ruthie. She swapped one decision nobody voted on for another. She skipped permission, and now she's asking the jury for forgiveness.
+2. **Don't decide alone (lead point).** Week 4 says risks should be judged "not in isolation or independently." Ruthie judged the risk, made the decision, and carried it out herself. That's what a vigilante is. Other Minnesota towns did it the right way: Columbia Heights, St. Paul, and Plymouth used council votes, and Fridley blocked immigration searches.
+3. **Legal isn't ethical.** Concede it, then turn it. Yes, Week 11 shows Uber's tracking was legal and still wrong. But the FTC went after Uber in 2017. The fix for a gap in the law was enforcement, not smashing Uber's servers.
+
+**When they say** "The data reached federal agents before any vote": "Slow isn't broken. When the system is slow, push harder through councils, audits, and elections. Don't grab a saw."
+
+**Close:** "Ruthie's cause deserves a hearing. Her method deserves a verdict. Convict, then show mercy at sentencing."
+
+**What to press Side 2 on (open debate).** Their weak spot is that they can't say where their rule stops. Ask one question, then stop and let them answer.
+
+1. **"Where's your line?"** (strongest) "If Ruthie is justified because she believed the cameras were harmful, what about the UK 5G arsonists? They believed it too." (CNBC, Apr 6, 2020: towers burned over a false 5G-Covid claim; one "was not a 5G mast.")
+   - They'll say: her harm was documented, and she didn't use fire.
+   - You: "So who decides whether the harm is documented enough? Ruthie decided alone. That's the problem."
+2. **"Who gave her the authority?"** (don't decide alone) "Some neighbors wanted those cameras. Who gave Ruthie the right to decide for them?"
+   - They'll say: the town didn't ask anyone either.
+   - You: "Agreed. That's a reason to demand a vote, not to skip it a second time."
+3. **"Did she ask permission?"** (informed consent) "You say the town never asked permission. Did Ruthie ask anyone before she took the cameras down?"
+   - They'll say: the two aren't equal; the cameras affected everyone.
+   - You: "Destroying public property affects everyone who paid for it. Week 2 doesn't make an exception for good causes."
+4. **"What did it achieve?"** (legal isn't ethical) "Columbia Heights and Plymouth voted to stop using their cameras, and St. Paul's council urged an end. What did ten stolen cameras do that those votes didn't?"
+   - They'll say: the votes came too late.
+   - You: "Her action came too late too. Data already shared stayed shared after the cameras came down."
+
+**If they turn it back on you:** "Fair. Our answer is to use the system and push it harder. What's yours, besides the saw?"
+
+**What to stress (whenever you get the floor).** Not questions, just themes to keep coming back to. The ones near the top matter most.
+
+1. **Agree about the problem, then attack her method.** Say it early and repeat it: "We agree the cameras are a problem." That takes away Side 2's best material. The debate then comes down to how she handled it, which is where you win.
+2. **What she did wasn't civil disobedience.** King said to break unjust laws "openly, lovingly, and with a willingness to accept the penalty." Ruthie acted at night, over ten nights, and calls her confession "not an admission of guilt." She skipped both conditions, so she can't borrow King's moral authority. It was sabotage done in secret.
+3. **Whatever rule frees Ruthie applies to everyone after her.** In London, vandalizing ULEZ cameras (the city's vehicle emissions-zone cameras) started as folk protest and escalated: Kevin Rees planted a homemade bomb next to one and got 15 years (CPS). "A rule that excuses Ruthie excuses whoever comes next."
+4. **Juries can be wrong in either direction.** Juries acquitted Zenger in 1735, and all-white juries also acquitted Emmett Till's killers in 1955. The power doesn't check whether the cause is good.
+5. **The free options were right there.** Council meetings are free. Minnesota's plate-reader law (§ 13.824) already requires a public log of camera use and audits that can shut the cameras down. Even the warrantless Ring footage has a legal fix: her lawyer can ask the court to throw it out.
+6. **Convict, then show mercy.** Her age and good intentions are reasons for a light sentence, not for acquittal. It keeps you from looking like the cruel side.
+7. **It didn't even work.** Private Ring cameras still caught her, and the town can buy new cameras. "Ten broken cameras didn't end surveillance. They just sent taxpayers the bill."
+
+If you can only stress two: **#1 and #3.**
+
+#### Position 2: She was right
+
+**Open:** "We're not saying breaking things is usually OK. We're saying the system failed here, and she was careful about how she responded."
+
+1. **Informed consent.** Week 2 asks, "Was it collected for the purpose you're using it for?" No resident agreed to have every car logged. Then traffic data was used for immigration searches: hundreds of them across the Twin Cities before Fridley blocked them on Jan 27, 2026, the same month Ruthie acted.
+2. **Don't decide alone.** Turn it around. Week 4 says don't decide in isolation, so who was the team that approved these cameras? Who decided who could search the data? The town skipped the process too, so it can't demand that Ruthie follow one it never used.
+3. **Legal isn't ethical (lead point).** Week 11 asks why Uber's tracking "wasn't illegal." Minnesota's law lets plate data go to "law enforcement," and federal agents count. Sharing the data was legal and still wrong. So "she broke the law" can't settle whether she was right.
+
+**When they say** "Where's your line? Does it excuse the 5G arsonists?": "No. They acted on a false claim and used fire. Ruthie's concern was documented in her own state, she hurt nobody, she only targeted the cameras, and she owned it in court."
+
+**Close:** "No law stopped the cameras in time. She took the least harmful action available and told the truth about it. A jury of her peers is the last check left, and it should use it."
+
+**Your job:** once your side is assigned, claim one point, practice it in two sentences, and you've made your contribution.
+
+**If stuck:** "Was the harm real, did she try the legal channels first, and was what she did proportionate?"
+
+---
+
 ## Quick card
 
 Read this right before you speak.
@@ -269,7 +394,7 @@ Week 4's Tech Accountability videos covered the multistate case alleging Meta de
 ### C. Direct action against technology, past and present
 
 - **Luddites (1811–1816).** They fought lost wages and degraded skilled work, not technology itself; machines were the reachable target. Parliament made frame-breaking a capital felony in 1812. **[outside]** P2: "Luddite" is a slur for people who were right about who'd bear the cost. P1: the lasting gains for workers came through unions and law, not broken frames.
-- **UK 5G mast arson (2020).** Attacks were driven by a false claim linking 5G to Covid; Vodafone said most masts attacked didn't even carry 5G (CNBC, Apr 6, 2020). **[outside]** P1's best "moral certainty can be wrong" example.
+- **UK 5G mast arson (2020).** Attacks were driven by a false claim linking 5G to Covid; Vodafone reported four of its masts attacked in 24 hours, and CNBC reported a burned EE mast in Birmingham "was not a 5G mast" (CNBC, Apr 6, 2020). **[outside]** P1's best "moral certainty can be wrong" example.
 - **Waymo.** A driverless car was smashed and set on fire by a crowd in San Francisco's Chinatown during Lunar New Year (Feb 10, 2024); no motive was established (ABC7); five Waymos were burned during June 2025 anti-ICE protests in Los Angeles, with NBC noting their 29 cameras and police cooperation as a source of anger. **[outside]**
 - **Data center attacks in Europe.** Arson at an AI data center construction site in Meudon, France (Nov 2025); Berlin power-cable sabotage cutting power to 45,000 homes, citing "power-thirsty data centres" (Jan 2026) (ICCT). **[outside]** P1: the Berlin attack hurt 45,000 households, the opposite of protecting neighbors. P2: Ruthie's action harmed no household.
 
@@ -321,7 +446,7 @@ Week 4's Tech Accountability videos covered the multistate case alleging Meta de
 
 **Point 2: Vigilantism replaces the community's judgment with one person's certainty.**
 
-- Example: UK 5G mast arsonists were certain too, and wrong (Vodafone: most masts attacked didn't carry 5G). ULEZ vandalism, tolerated as folk protest, escalated to Kevin Rees's bomb and a 15-year sentence. The Berlin data center sabotage cut power to 45,000 homes. **[outside]**
+- Example: UK 5G mast arsonists were certain too, and wrong (CNBC: one burned Birmingham mast "was not a 5G mast"). ULEZ vandalism, tolerated as folk protest, escalated to Kevin Rees's bomb and a 15-year sentence. The Berlin data center sabotage cut power to 45,000 homes. **[outside]**
 - Say: "Ruthie decided alone that her neighbors' cameras had to go, on behalf of neighbors she called paranoid. Dewey defines ethics as choice 'as affected by the rights of others' (Week 3, slide 17). What about the neighbors who wanted the cameras?"
 - Idea behind it: a rule that excuses Ruthie because her cause is good also excuses the next person whose cause _they_ think is good. Jury nullification freed Zenger, and it also freed Emmett Till's killers. The power doesn't check whether the cause is right.
 
